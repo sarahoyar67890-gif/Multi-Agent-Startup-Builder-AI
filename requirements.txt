@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-groq
+langchain-community
+chromadb
+sentence-transformers
+streamlit
+fastapi
+uvicorn
+python-dotenv
+tavily-python
+pydantic
+duckduckgo-search
